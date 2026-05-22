@@ -1,0 +1,55 @@
+body {
+  background: whitesmoke;
+  font-family: sans-serif;
+}
+.D2 {
+  background: white;
+  width: 310px;
+  border-radius: 25px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 35px;
+}
+
+button {
+  background: royalblue;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.D1 {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.D {
+  color: royalblue;
+  background: lavender;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 25px;
+}
+
+.avatar {
+  background: royalblue;
+  color: white;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 80px;
+  font-size: 22px;
+}
